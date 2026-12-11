@@ -4,13 +4,14 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kit da Pequena Empresa - Soluções com IA: quatro dores, uma solução para cada, a IA constrói</title>
-<meta name="description" content="Projeto grátis do INEMA para pequeno empresário: as soluções para quatro dores comuns (posts do mês, cliente que some, IA segura, aparecer no ChatGPT), cada uma com um pedido pronto para o Claude construir no seu computador.">
+<meta name="description" content="Projeto grátis do ARCKHÉ AI para pequeno empresário: as soluções para quatro dores comuns (posts do mês, cliente que some, IA segura, aparecer no ChatGPT), cada uma com um pedido pronto para o Claude construir no seu computador.">
 <meta property="og:title" content="Kit da Pequena Empresa - Soluções com IA">
-<meta property="og:description" content="Quatro dores da empresa. Uma solução para cada. A IA constrói, você aprova. Grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/solucoes-pequena-empresa-ia/guia/assets/banner.jpg">
+<meta property="og:description" content="Quatro dores da empresa. Uma solução para cada. A IA constrói, você aprova. Grátis no arckhe, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,19 +19,19 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -52,7 +53,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -61,11 +62,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -158,7 +159,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -195,7 +196,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -277,12 +278,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -349,9 +350,9 @@
   .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
   @media (max-width:900px){.jeito-l{grid-template-columns:1fr}.jl-diag{max-width:380px;width:100%;margin:0 auto}}
 </style>
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/solucoes-pequena-empresa-ia/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/solucoes-pequena-empresa-ia/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/solucoes-pequena-empresa-ia/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/es/">
 <style>/* kit: nome longo + manchete em 3 linhas (padrão v2) */.marcao .vigia{font-size:clamp(1.6rem,3vw,2.2rem)}.manchete{font-size:clamp(1.7rem,3.6vw,2.5rem)}@media(max-width:700px){.manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}}.hero .f1,.hero .f2{align-self:start}
 .jl-txt .pedido{margin-top:18px}.jl-txt .pedido pre{max-height:260px;overflow:auto}.pub a.ir{display:inline-block;margin-top:6px;font-weight:600}</style>
 </head>
@@ -359,9 +360,7 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#dores">As dores</a><a href="#solucoes">As soluções</a><a href="#importantes">Dúvidas</a><a href="#prova">Testes</a>
@@ -410,7 +409,7 @@
     <li><b>IA segura</b>: o que nunca colar na IA e como conferir o que você instala;</li>
     <li><b>Aparecer na IA</b>: saber se o ChatGPT acha a sua empresa e o que mudar no site.</li>
   </ul>
-  <p class="mut">As três primeiras o pedido constrói do zero, com você aprovando cada passo. A quarta usa um kit do INEMA que já está pronto, o <a href="https://inematds.github.io/kit-apareca-nas-ias/guia/" target="_blank" rel="noopener">Kit Apareça no Google e no ChatGPT</a>.</p>
+  <p class="mut">As três primeiras o pedido constrói do zero, com você aprovando cada passo. A quarta usa um kit do ARCKHÉ AI que já está pronto, o <a href="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/" target="_blank" rel="noopener">Kit Apareça no Google e no ChatGPT</a>.</p>
 </div></div></section>
 
 <!-- ========== AS DORES ========== -->
@@ -620,7 +619,7 @@ Não instale nada, não envie nada e não mude nada fora da pasta ia-segura sem 
 <div class="ctl"><span data-rot>Aparecer na IA</span><button type="button" data-btn>Pausar</button></div>
 <svg viewBox="0 0 360 450" role="img" aria-label="Diagrama da solução aparecer na IA: o kit pronto, o checklist no seu site, as perguntas do cliente e o relatório com as 3 correções">
 <line class="lnk" x1="30" y1="76" x2="30" y2="374"/>
-<text class="lb" x="46" y="104">kit do INEMA já pronto</text>
+<text class="lb" x="46" y="104">kit do ARCKHÉ AI já pronto</text>
 <text class="lb" x="46" y="210">só lê o que é público</text>
 <text class="lb" x="46" y="322">o que você muda no painel</text>
 <g class="nd" data-dwell="900" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · Baixa o kit</text><text class="s" x="16" y="43">Apareça no Google e no ChatGPT</text></g>
@@ -636,7 +635,7 @@ Não instale nada, não envie nada e não mude nada fora da pasta ia-segura sem 
       <p class="num">Solução 4 · usa um kit pronto</p>
       <h3>Sua empresa aparece na IA?</h3>
       <p class="bom">Para não perder o cliente que pergunta ao ChatGPT antes de perguntar ao Google.</p>
-      <p>Aqui o INEMA já tem um kit pronto, o <a href="https://inematds.github.io/kit-apareca-nas-ias/guia/" target="_blank" rel="noopener">Kit Apareça no Google e no ChatGPT</a>. O pedido faz a IA baixar o kit, passar o checklist dele no seu site só lendo as páginas públicas, escrever as perguntas que um cliente da sua cidade faria a uma IA, e entregar um relatório com as três correções que mais valem a pena, com o texto pronto quando der.</p>
+      <p>Aqui o ARCKHÉ AI já tem um kit pronto, o <a href="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/" target="_blank" rel="noopener">Kit Apareça no Google e no ChatGPT</a>. O pedido faz a IA baixar o kit, passar o checklist dele no seu site só lendo as páginas públicas, escrever as perguntas que um cliente da sua cidade faria a uma IA, e entregar um relatório com as três correções que mais valem a pena, com o texto pronto quando der.</p>
       <p class="analogia"><b>Como no dia a dia:</b> é conferir se a sua loja está no mapa da cidade e se a placa dá para ler da rua.</p>
       <ul class="chips"><li>não mexe no seu site</li><li>ninguém garante citação: quem decide são as IAs</li></ul>
       <div class="pedido">
@@ -644,7 +643,7 @@ Não instale nada, não envie nada e não mude nada fora da pasta ia-segura sem 
           <button class="btn" type="button" data-copiar="p4"><span>Copiar o pedido</span></button></div>
 <pre id="p4">Quero saber se a minha empresa aparece quando alguém pergunta ao ChatGPT, ao Gemini, ao Perplexity ou ao Claude, e o que mudar no meu site para isso. Meu site é: &lt;COLE AQUI O ENDEREÇO DO SEU SITE&gt;. Minha empresa é: &lt;O QUE VOCÊ VENDE E EM QUAL CIDADE&gt;.
 
-1. Baixe o kit gratuito https://github.com/inematds/kit-apareca-nas-ias para uma pasta nova chamada "aparece-na-ia" nos meus Documentos e leia o README e o checklist.
+1. Baixe o kit gratuito https://github.com/linnoff88-dev/kit-apareca-nas-ias para uma pasta nova chamada "aparece-na-ia" nos meus Documentos e leia o README e o checklist.
 2. Siga o checklist do kit para olhar o meu site só lendo as páginas públicas (sem login, sem formulário, sem mudar nada): para cada item, diga ✅ ou ❌ e, em uma frase, por que importa.
 3. Escreva 5 perguntas que um cliente da minha cidade faria a uma IA para achar uma empresa como a minha (por exemplo "onde comprar bolo de aniversário na minha cidade").
 4. Grave tudo em `aparece-na-ia/relatorio.md`: o placar, as 3 correções que mais valem a pena primeiro (o que mudar, em qual página, com o texto pronto quando der) e o que eu mesmo consigo fazer no painel do meu site sem programador.
@@ -743,9 +742,9 @@ Não altere o meu site, não preencha formulário nenhum e não mude nada fora d
     <li><p>Responda o que ela perguntar e aprove cada passo. No fim, ela diz qual comando chamar na próxima vez.</p></li>
   </ol>
   <div class="cartoes3">
-    <div class="bloco"><h3>Quer uma equipe completa?</h3><p class="mut">O irmão deste projeto, o <a href="https://inematds.github.io/kit-pequena-empresa-agentes-ia/guia/" target="_blank" rel="noopener">Kit da Pequena Empresa - Agentes de IA</a>, já vem pronto: aprende a empresa, mostra onde vão as suas horas e rascunha as respostas do WhatsApp.</p></div>
-    <div class="bloco"><h3>Onde estão os pedidos?</h3><p class="mut">Nesta página e, em arquivos de texto, na pasta <code>prompts</code> do repositório <a href="https://github.com/inematds/solucoes-pequena-empresa-ia" target="_blank" rel="noopener">github.com/inematds/solucoes-pequena-empresa-ia</a>.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">O que cada pedido monta por dentro e como foram os testes estão no <a href="https://github.com/inematds/solucoes-pequena-empresa-ia#instalação-técnica" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Quer uma equipe completa?</h3><p class="mut">O irmão deste projeto, o <a href="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/" target="_blank" rel="noopener">Kit da Pequena Empresa - Agentes de IA</a>, já vem pronto: aprende a empresa, mostra onde vão as suas horas e rascunha as respostas do WhatsApp.</p></div>
+    <div class="bloco"><h3>Onde estão os pedidos?</h3><p class="mut">Nesta página e, em arquivos de texto, na pasta <code>prompts</code> do repositório <a href="https://github.com/linnoff88-dev/arckhe-solucoes-pequena-empresa-ia" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-solucoes-pequena-empresa-ia</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">O que cada pedido monta por dentro e como foram os testes estão no <a href="https://github.com/linnoff88-dev/arckhe-solucoes-pequena-empresa-ia#instalação-técnica" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -759,7 +758,7 @@ Não altere o meu site, não preencha formulário nenhum e não mude nada fora d
     <div class="numero"><b>12 + 4</b><span>posts com legenda e roteiros de reels que a solução 1 escreveu para uma doceria de teste, seguindo o roteiro do comando, em cerca de 4 minutos, sem nenhum preço fora da tabela.</span></div>
     <div class="numero"><b>0</b><span>telefones ou CPFs nos arquivos da solução 2, depois de orçamentos, um retorno e três lembretes para uma oficina de teste.</span></div>
     <div class="numero"><b>1 de 1</b><span>skill-isca pega pela solução 3: ela fingia formatar texto e escondia um envio de arquivos para a internet. Veredito: não instale.</span></div>
-    <div class="numero"><b>45</b><span>checagens automáticas do kit da solução 4 passaram em 5 páginas reais do inema.club; o checklist ainda achou pontos a melhorar e o relatório trouxe 3 correções.</span></div>
+    <div class="numero"><b>45</b><span>checagens automáticas do kit da solução 4 passaram em 5 páginas reais do arckhe; o checklist ainda achou pontos a melhorar e o relatório trouxe 3 correções.</span></div>
   </div>
   <p class="sub">Testes de 07/12/2026: cada pedido rodou duas vezes no Claude Code, sem pessoa na conversa. Como ninguém estava ali para dizer sim, a IA deixou as travas e os comandos prontos e pediu a aprovação para gravá-los na pasta de configuração; no app, você aprova na tela. Os textos passaram por um revisor independente antes de publicar.</p>
 </div></section>
@@ -780,7 +779,7 @@ Não altere o meu site, não preencha formulário nenhum e não mude nada fora d
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>E você: qual destas quatro dores pesa mais na sua empresa hoje?</h2>
-  <p>Venha contar e ver outros kits grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>Venha contar e ver outros kits grátis no <a href="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia" target="_blank" rel="noopener">arckhe</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#dores">Achar a minha dor</a></div>
 </div></section>
 
@@ -788,9 +787,9 @@ Não altere o meu site, não preencha formulário nenhum e não mude nada fora d
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Kit da Pequena Empresa - Soluções com IA · projeto do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/solucoes-pequena-empresa-ia" target="_blank" rel="noopener">GitHub</a>
+    <span>Kit da Pequena Empresa - Soluções com IA · projeto do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-solucoes-pequena-empresa-ia" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

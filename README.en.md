@@ -1,6 +1,6 @@
 # Small Business Kit - AI Solutions
 
-[![Small Business Kit - AI Solutions](guia/assets/banner-en.jpg)](https://inematds.github.io/solucoes-pequena-empresa-ia/guia/en/)
+[![Small Business Kit - AI Solutions](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,7 +15,7 @@ about your business, tests it with you, and teaches you the command to use it ag
 
 ## 📖 User guide
 
-Full guide (landing page + the 4 solutions with a copy button): **https://inematds.github.io/solucoes-pequena-empresa-ia/guia/en/**
+Full guide (landing page + the 4 solutions with a copy button): **https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/en/**
 
 ## The 4 solutions
 
@@ -24,7 +24,7 @@ Full guide (landing page + the 4 solutions with a copy button): **https://inemat
 | "I don't have time to post" | **The month's posts ready before lunch**: a calendar of 12 posts, captions in your voice, and 4 reel scripts to shoot in one afternoon | [`prompts/1-conteudo.md`](prompts/en/1-conteudo.md) | the prompt builds it |
 | "The client asks for a price and vanishes" | **Clients who don't vanish**: an instant quote, follow-ups on day 2 and day 7, a reminder the day before | [`prompts/2-cliente-que-nao-some.md`](prompts/en/2-cliente-que-nao-some.md) | the prompt builds it |
 | "I'm afraid of using AI the wrong way" | **Safe AI in your business**: a one-page policy, text masked before you paste it, checking a skill before you install it | [`prompts/3-ia-segura.md`](prompts/en/3-ia-segura.md) | the prompt builds it |
-| "Nobody finds me" | **Does your business show up in AI?**: a checklist on your website, your clients' questions, the 3 fixes to do first | [`prompts/4-aparece-na-ia.md`](prompts/en/4-aparece-na-ia.md) | uses the [kit-apareca-nas-ias](https://github.com/inematds/kit-apareca-nas-ias), already built |
+| "Nobody finds me" | **Does your business show up in AI?**: a checklist on your website, your clients' questions, the 3 fixes to do first | [`prompts/4-aparece-na-ia.md`](prompts/en/4-aparece-na-ia.md) | uses the [kit-apareca-nas-ias](https://github.com/linnoff88-dev/kit-apareca-nas-ias), already built |
 
 ## Getting started
 
@@ -33,7 +33,7 @@ Full guide (landing page + the 4 solutions with a copy button): **https://inemat
 3. Answer the AI's questions and approve each step. At the end, it tells you which command to call next time.
 
 Want a ready-made team instead of building? This project's sister is the
-[Small Business Kit - AI Agents](https://github.com/inematds/kit-pequena-empresa-agentes-ia).
+[Small Business Kit - AI Agents](https://github.com/linnoff88-dev/kit-pequena-empresa-agentes-ia).
 
 ---
 
@@ -55,7 +55,7 @@ installer: each prompt is a text file in `prompts/` that Claude Code runs, creat
 `.env` or any file with "senha" (password) in its name. The generated `CLAUDE.md` files forbid publishing, sending, making up prices or deadlines,
 and keeping any client data beyond their first name. Every prompt ends with "don't change anything outside the folder without my yes."
 
-**Tests:** December 7, 2026, two rounds. Each prompt ran with `claude -p --model sonnet --permission-mode acceptEdits` in an empty folder with a made-up business. (1) bakery → 12 posts + 4 reels, only prices from the profile. (2) auto repair shop → 2 quotes, 1 follow-up, 3 reminders; `grep` found no phone number or CPF (Brazilian taxpayer ID). (3) hair salon → `/antes-de-colar` masked 13 items; `/conferir-skill` caught the bait skill with hidden `tar` + `curl` → "don't install." (4) inema.club → kit cloned, `confere.sh` on 5 pages: 45 ok, 0 failures. In `-p` mode, Claude Code doesn't write to `.claude/` without approval: the files go to a proposals folder and the AI asks for your yes. In the app, the owner approves on screen.
+**Tests:** December 7, 2026, two rounds. Each prompt ran with `claude -p --model sonnet --permission-mode acceptEdits` in an empty folder with a made-up business. (1) bakery → 12 posts + 4 reels, only prices from the profile. (2) auto repair shop → 2 quotes, 1 follow-up, 3 reminders; `grep` found no phone number or CPF (Brazilian taxpayer ID). (3) hair salon → `/antes-de-colar` masked 13 items; `/conferir-skill` caught the bait skill with hidden `tar` + `curl` → "don't install." (4) arckhe → kit cloned, `confere.sh` on 5 pages: 45 ok, 0 failures. In `-p` mode, Claude Code doesn't write to `.claude/` without approval: the files go to a proposals folder and the AI asks for your yes. In the app, the owner approves on screen.
 
 ## The process, start to finish
 
@@ -70,6 +70,6 @@ and keeping any client data beyond their first name. Every prompt ends with "don
 
 - **Roadmap:** the guide (the pains, how it works, the solutions).
 - **Playbook:** the prompts in `prompts/` play this role. Each one is the step-by-step from an empty folder to a working solution. No separate `PLAYBOOK.md`.
-- **Kit:** solution 4 has a ready-made kit ([kit-apareca-nas-ias](https://github.com/inematds/kit-apareca-nas-ias)). Solutions 1–3 don't have a downloadable kit yet: the prompt builds it.
+- **Kit:** solution 4 has a ready-made kit ([kit-apareca-nas-ias](https://github.com/linnoff88-dev/kit-apareca-nas-ias)). Solutions 1–3 don't have a downloadable kit yet: the prompt builds it.
 
-Free and open, from [INEMA.CLUB](https://inema.club).
+Free and open, from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia).

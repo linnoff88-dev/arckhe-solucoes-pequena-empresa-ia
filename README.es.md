@@ -1,6 +1,6 @@
 # Kit de la Pequeña Empresa - Soluciones con IA
 
-[![Kit de la Pequeña Empresa - Soluciones con IA](guia/assets/banner-es.jpg)](https://inematds.github.io/solucoes-pequena-empresa-ia/guia/es/)
+[![Kit de la Pequeña Empresa - Soluciones con IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,7 +15,7 @@ tu empresa, la prueba contigo y te enseña el comando para usarla de nuevo. Nada
 
 ## 📖 Guía de uso
 
-Guía completa (página de inicio + las 4 soluciones con el botón de copiar): **https://inematds.github.io/solucoes-pequena-empresa-ia/guia/es/**
+Guía completa (página de inicio + las 4 soluciones con el botón de copiar): **https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia/guia/es/**
 
 ## Las 4 soluciones
 
@@ -24,7 +24,7 @@ Guía completa (página de inicio + las 4 soluciones con el botón de copiar): *
 | "No tengo tiempo para publicar" | **Los posts del mes listos antes del almuerzo**: calendario de 12 posts, textos en tu tono y 4 guiones de reels para grabar en una tarde | [`prompts/1-conteudo.md`](prompts/es/1-conteudo.md) | el pedido lo construye |
 | "El cliente pide precio y desaparece" | **Clientes que no desaparecen**: presupuesto al momento, seguimiento al 2º y al 7º día, recordatorio el día anterior | [`prompts/2-cliente-que-nao-some.md`](prompts/es/2-cliente-que-nao-some.md) | el pedido lo construye |
 | "Me da miedo usar mal la IA" | **IA segura en la empresa**: política de una página, texto con datos ocultos antes de pegarlo, revisar la skill antes de instalarla | [`prompts/3-ia-segura.md`](prompts/es/3-ia-segura.md) | el pedido lo construye |
-| "Nadie me encuentra" | **¿Tu empresa aparece en la IA?**: checklist en tu sitio web, preguntas del cliente, 3 correcciones primero | [`prompts/4-aparece-na-ia.md`](prompts/es/4-aparece-na-ia.md) | usa el [kit-apareca-nas-ias](https://github.com/inematds/kit-apareca-nas-ias), ya listo |
+| "Nadie me encuentra" | **¿Tu empresa aparece en la IA?**: checklist en tu sitio web, preguntas del cliente, 3 correcciones primero | [`prompts/4-aparece-na-ia.md`](prompts/es/4-aparece-na-ia.md) | usa el [kit-apareca-nas-ias](https://github.com/linnoff88-dev/kit-apareca-nas-ias), ya listo |
 
 ## Empezar
 
@@ -33,7 +33,7 @@ Guía completa (página de inicio + las 4 soluciones con el botón de copiar): *
 3. Responde lo que la IA te pregunte y aprueba cada paso. Al final, te dice qué comando usar la próxima vez.
 
 ¿Prefieres un equipo listo en vez de construirlo? El proyecto hermano de este es el
-[Kit de la Pequeña Empresa - Agentes de IA](https://github.com/inematds/kit-pequena-empresa-agentes-ia).
+[Kit de la Pequeña Empresa - Agentes de IA](https://github.com/linnoff88-dev/kit-pequena-empresa-agentes-ia).
 
 ---
 
@@ -55,7 +55,7 @@ instalador: cada pedido es un texto en `prompts/` que Claude Code ejecuta, crean
 `.env` y de archivos con "senha" (contraseña) en el nombre. Los `CLAUDE.md` generados prohíben publicar, enviar, inventar precios o plazos y
 guardar datos del cliente más allá del primer nombre. Todos los pedidos terminan con "no cambies nada fuera de la carpeta sin mi sí".
 
-**Pruebas:** 07/12/2026, dos rondas, cada pedido con `claude -p --model sonnet --permission-mode acceptEdits` en una carpeta vacía y una empresa inventada. (1) pastelería → 12 posts + 4 reels, solo precios del perfil. (2) taller mecánico → 2 presupuestos, 1 seguimiento, 3 recordatorios; `grep` sin teléfono ni CPF (el número de identificación personal de Brasil). (3) salón de belleza → `/antes-de-colar` ocultó 13 datos; `/conferir-skill` detectó la skill trampa con `tar` + `curl` escondidos → "no la instales". (4) inema.club → kit clonado, `confere.sh` en 5 páginas: 45 ok, 0 fallas. En modo `-p`, Claude Code no escribe en `.claude/` sin aprobación: los archivos quedan en una carpeta de propuestas y la IA pide el sí; en la app, el dueño aprueba en la pantalla.
+**Pruebas:** 07/12/2026, dos rondas, cada pedido con `claude -p --model sonnet --permission-mode acceptEdits` en una carpeta vacía y una empresa inventada. (1) pastelería → 12 posts + 4 reels, solo precios del perfil. (2) taller mecánico → 2 presupuestos, 1 seguimiento, 3 recordatorios; `grep` sin teléfono ni CPF (el número de identificación personal de Brasil). (3) salón de belleza → `/antes-de-colar` ocultó 13 datos; `/conferir-skill` detectó la skill trampa con `tar` + `curl` escondidos → "no la instales". (4) arckhe → kit clonado, `confere.sh` en 5 páginas: 45 ok, 0 fallas. En modo `-p`, Claude Code no escribe en `.claude/` sin aprobación: los archivos quedan en una carpeta de propuestas y la IA pide el sí; en la app, el dueño aprueba en la pantalla.
 
 ## El proceso, de principio a fin
 
@@ -70,6 +70,6 @@ guardar datos del cliente más allá del primer nombre. Todos los pedidos termin
 
 - **Roadmap:** la guía (los dolores, cómo funciona, las soluciones).
 - **Playbook:** los propios pedidos en `prompts/` cumplen ese papel: cada uno es el paso a paso desde la carpeta vacía hasta la solución funcionando. No hay un `PLAYBOOK.md` aparte.
-- **Kit:** la solución 4 tiene un kit listo ([kit-apareca-nas-ias](https://github.com/inematds/kit-apareca-nas-ias)); las soluciones 1–3 todavía no tienen un kit listo para descargar: el pedido lo construye.
+- **Kit:** la solución 4 tiene un kit listo ([kit-apareca-nas-ias](https://github.com/linnoff88-dev/kit-apareca-nas-ias)); las soluciones 1–3 todavía no tienen un kit listo para descargar: el pedido lo construye.
 
-Gratis y abierto, de [INEMA.CLUB](https://inema.club).
+Gratis y abierto, de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-solucoes-pequena-empresa-ia).
